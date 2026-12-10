@@ -7,6 +7,7 @@
     <link rel="stylesheet" href="css/common.css">
     <link rel="stylesheet" href="css/khuyen-mai.css">
     <script src="js/common.js" defer></script>
+    <script src="js/ma-giam-gia.js" defer></script>
 </head>
 
 <body>
@@ -59,12 +60,20 @@
 
             <div class="clear"></div>
         </div>
-        <!-- ===== MÃ GIẢM GIÁ ===== -->
+        <!-- ===== MÃ GIA ̉M GIÁ ===== -->
         <div class="section">
             <div class="coupon">
-                <p>Nhập mã giảm giá khi thanh toán</p>
+                <p>Nhập mã giảm giá khi thanh toán</p>
                 <p class="code">MOBILE2026</p>
-                <p>Giảm thêm 200.000 đ cho đơn hàng từ 3.000.000 đ</p>
+                <p>Giảm thêm 200.000 đ cho đơn hàng từ 3.000.000 đ</p>
+            </div>
+            <!-- Ô kiểm tra mã giảm giá (MỚI) -->
+            <div class="coupon-check">
+                <h3>Kiểm tra mã giảm giá</h3>
+                <input type="text" id="coupon-input" placeholder="Nhập mã, ví dụ: MOBILE2026">
+                <input type="number" id="order-total" placeholder="Giá trị đơn hàng (đ)">
+                <button type="button" id="btn-coupon" class="btn">Áp dụng</button>
+                <p id="coupon-result"></p>
             </div>
         </div>
         <!-- ===== FOOTER (giống nhau ở mọi trang) ===== -->
