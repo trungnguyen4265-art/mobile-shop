@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Thử nghiệm DOM</title>
+</head>
+
+<body>
+    <input type="number" id="price" placeholder="Nhập giá">
+    <button type="button" id="btn-double">Nhân đôi</button>
+    <p id="result"></p>
+    <script>
+        const priceInput = document.getElementById("price");
+        const doubleButton = document.getElementById("btn-double");
+        const result = document.getElementById("result");
+        doubleButton.addEventListener("click", function () {
+            const price = Number(priceInput.value); // chuỗi -> số
+            result.textContent = "Gấp đôi: " + (price * 2);
+        });
+    </script>
+</body>
+
+</html>
